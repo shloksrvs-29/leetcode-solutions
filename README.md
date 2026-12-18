@@ -166,6 +166,7 @@ A collection of my LeetCode and DSA solutions with clean code, optimized approac
 | [0217-contains-duplicate](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0268-missing-number) |
 | [0303-range-sum-query-immutable](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0324-wiggle-sort-ii](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
@@ -410,6 +411,7 @@ A collection of my LeetCode and DSA solutions with clean code, optimized approac
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/shloksrvs-29/leetcode-solutions/tree/master/0724-find-pivot-index) |
